@@ -122,3 +122,5 @@ Atualmente a área de TI realiza as solicitações (como por exemplo o cadastro 
 Através dos recursos de relatórios online, irá agilizar a tomada de decisões pelos gerentes globais.Que poderão tomar medidas efetivas com base nos dados para alavancar e impulsionar o negócio.
 
 
+
+
