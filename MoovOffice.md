@@ -10,35 +10,53 @@ Turma B
 
 ## MoovOffice
 
-Baseado no caso apresentado e usando a área escolhida, escrever um resumo descritivo da empresa e quais problemas ela está enfrentando atualmente.
+### Baseado no caso apresentado e usando a área escolhida, escrever um resumo descritivo da empresa e quais problemas ela está enfrentando atualmente.
+
 Resposta: A Tades ltda. É uma empresa do ramo de móveis para escritório que, devido aos seus ganhos aumento de vendas de móveis para escritório durante o período de home office por conta da pandemia, conseguiu montar outras 3 filiais além de São Paulo(matriz): Campina Grande, Joinville e Brasília.
 Hoje existe um sistema implantado em todas as unidades, todavia, ele não está interconectado e ninguém possui acesso aos códigos-fonte. O que dificulta e impacta diretamente os negócios. O cadastro de produtos, assim como o balanço de vendas só se dá de forma individual e manual (usando planilhas), o que dificulta o trabalho da gerência e possibilita fraudes ou erros.
 Da mesma forma que não é possível para um vendedor verificar se existe um produto em estoque em uma outra filial para solicitar uma encomenda, verificar o prazo e afins…
   
-Listar no mínimo 2 tarefas realizadas pelos funcionários de cada área da empresa (retaguarda, vendas e equipe de TI), indicar a frequência da realização da tarefa (quantas vezes por hora, diariamente, semanalmente, mensalmente, etc) e descrever qual o fluxo de trabalho para que a tarefa seja realizada.
+### Listar no mínimo 2 tarefas realizadas pelos funcionários de cada área da empresa (retaguarda, vendas e equipe de TI), indicar a frequência da realização da tarefa (quantas vezes por hora, diariamente, semanalmente, mensalmente, etc) e descrever qual o fluxo de trabalho para que a tarefa seja realizada.
+
 Resposta:
+
  Retaguarda:
+
 Cadastrar Produto:
+
 A equipe de retaguarda da MoovOffice adquire matéria-prima e começa a produzir seus primeiros modelos para venda, porém para que os vendedores possam fazê-la, é necessário que a retaguarda os cadastre no sistema da respectiva unidade, com a quantidade, caractéristicas, opções de tamanho, valor... esta atividade é realizada pelo menos 3x ao dia.
+
 Manter Produto
+
 A equipe de retaguarda da Tades ltda faz as atualizações no estoque quando uma venda é feita ou produto retorna à loja. Assim como atualiza o preço, descrição e afins. Esse procedimento é feito em média 35 vezes ao dia(unidade).
 Vendas
+
 Consultar produtos 
+
 Os clientes dirigem-se até uma loja física e nela são atendidos por um vendedor. Os vendedores fazem a busca do produto desejado em sistema, verificam a disponibilidade de retirada imediata ou, se for o caso, a encomenda para retirada na loja ou entrega a domicílio.
+
 Fazer venda
+
 Encontrado o produto desejado, o vendedor realiza a venda, preenchendo um cadastro do cliente(se não cadastrado) e informando o meio de pagamento no sistema;
+
 TI
+
 Cadastrar Funcionário
+
 Apenas a equipe de TI, pode inserir ou liberar usuários no sistema. Suas informações são fornecidas pelo RH através o e-mail. Após cadastrado, o funcionário em questão poderá acessar o sistema conforme sua alçada/permissão (leitura, cadastro, alteração...);
+
 Atendimento técnico
+
 É solicitado À equipe do TI a correção de BUGS, assim como a resolução de dúvidas. Os funcionários solicitantes entram em contato com a equipe através do telefone ou e-mail.
 
 Listar os principais problemas enfrentados dentro de cada área da empresa (retaguarda, vendas e equipe de TI);
+
 Retaguarda: O cadastro e manutenção de produto se dá de maneira individual, o que dificulta o trabalho quando se trata, por exemplo, de um produto que será disponibilizado em todas as filiais e matriz;
+
 Vendas: Não é possível para gerência contabilizar e criar estatísticas baseadas nos produtos vendidos e clientes cadastrados nas unidade no geral, tendo que consultar e extrair os dados de unidade em unidade. E além disso, o controle de vendas se dá através de planilhas, o que torna-se muito propício a erros ou fraudes.
 TI: Não existe um canal centralizado que reúna todas as suas demandas como a liberação ou cadastro de usuários ou até mesmo a notícia de um BUG.
 
-Listar os principais produtos OU serviços fornecidos pelo cliente dentro da área escolhida (mínimo de 5 categorias de produtos OU 3 serviços – depende da área escolhida).
+### Listar os principais produtos OU serviços fornecidos pelo cliente dentro da área escolhida (mínimo de 5 categorias de produtos OU 3 serviços – depende da área escolhida).
 Mesa para computador;
 Armário com chave;
 Cadeira giratória;
