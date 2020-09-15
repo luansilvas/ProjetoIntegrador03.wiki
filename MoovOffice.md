@@ -75,7 +75,7 @@ Outra vantagem ao adotar o sistema é a “padronização” de todos os departa
 
 ### Identificar e listar as principais funcionalidades que deverão ser desenvolvidas para resolver os problemas da empresa e indicar a qual área ou pessoa da empresa será beneficiada. Indicar também quem será o usuário da funcionalidade.
 
-**Resposta: **
+**Resposta:**
 
 **Extração de relatórios unificados** - Funcionalidade que poderá mostrar dados de todas unidades ou por unidade. Quem poderá se beneficiar desta funcionalidade será a equipe de retaguarda (marketing) e a gerência vendas. Uma vez que elas poderão tomar medidas para aumento dos números, como propagandas direcionadas ou capacitar melhor os vendedores, dentre outros.
 
