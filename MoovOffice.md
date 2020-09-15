@@ -1,18 +1,20 @@
 # MoovOffice
 
-Projeto Integrador: ## Desenvolvimento De Sistemas Orientado A Objetos
+Projeto Integrador: 
+## Desenvolvimento De Sistemas Orientado A Objetos
+
 Integrantes:
-Eduardo Rocha   	
-Gustavo Moraes
-Jaqueline dos Santos     	
-Luan Santos
+* Eduardo Rocha   	
+* Gustavo Moraes
+* Jaqueline dos Santos     	
+* Luan Santos
 Turma B
 
-## MoovOffice
+## Requisitos do Sistema MoovOffice:
 
 ### Baseado no caso apresentado e usando a área escolhida, escrever um resumo descritivo da empresa e quais problemas ela está enfrentando atualmente.
 
-**Resposta:** A Tades ltda. É uma empresa do ramo de móveis para escritório que, devido aos seus ganhos aumento de vendas de móveis para escritório durante o período de home office por conta da pandemia, conseguiu montar outras 3 filiais além de São Paulo(matriz): Campina Grande, Joinville e Brasília.
+**Resposta:** A **Tades ltda**. É uma empresa do ramo de móveis para escritório que, devido aos seus ganhos aumento de vendas de móveis para escritório durante o período de home office por conta da pandemia, conseguiu montar outras 3 filiais além de São Paulo(matriz): Campina Grande, Joinville e Brasília.
 Hoje existe um sistema implantado em todas as unidades, todavia, ele não está interconectado e ninguém possui acesso aos códigos-fonte. O que dificulta e impacta diretamente os negócios. O cadastro de produtos, assim como o balanço de vendas só se dá de forma individual e manual (usando planilhas), o que dificulta o trabalho da gerência e possibilita fraudes ou erros.
 Da mesma forma que não é possível para um vendedor verificar se existe um produto em estoque em uma outra filial para solicitar uma encomenda, verificar o prazo e afins…
   
